@@ -421,7 +421,6 @@
     (ok amount)
   )
 )
-
 ;; Deposit funds to contract
 (define-public (deposit (amount uint))
   (begin
