@@ -485,7 +485,6 @@
 (define-read-only (get-recipient-slot-4)
   (map-get? recipient-slot-4 { key: u0 })
 )
-
 ;; Check if user is contract owner
 (define-read-only (is-contract-owner (user principal))
   (is-eq user CONTRACT-OWNER))
