@@ -399,7 +399,6 @@
     )
   )
 )
-
 ;; Withdraw balance
 (define-public (withdraw (amount uint))
   (let (
