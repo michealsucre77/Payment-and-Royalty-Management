@@ -168,7 +168,6 @@
     )
   )
 )
-
 ;; Make payment with automatic royalty distribution
 (define-public (make-payment (recipient principal) (amount uint))
   (begin
