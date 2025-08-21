@@ -111,7 +111,6 @@
     )
   )
 )
-
 ;; Deactivate royalty recipient (only contract owner)
 (define-public (deactivate-recipient (recipient principal))
   (begin
