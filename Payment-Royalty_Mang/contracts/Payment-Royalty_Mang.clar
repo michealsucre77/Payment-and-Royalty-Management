@@ -448,7 +448,6 @@
 (define-read-only (get-balance (user principal))
   (default-to u0 (get balance (map-get? user-balances { user: user })))
 )
-
 ;; Get royalty recipient info
 (define-read-only (get-royalty-recipient (recipient principal))
   (map-get? royalty-recipients { recipient: recipient })
