@@ -96,7 +96,6 @@
     (ok true)
   )
 )
-
 ;; Update royalty recipient percentage (only contract owner)
 (define-public (update-royalty-percentage (recipient principal) (new-percentage uint))
   (begin
