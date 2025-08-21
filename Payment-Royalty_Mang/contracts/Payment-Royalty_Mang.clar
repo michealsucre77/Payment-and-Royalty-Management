@@ -465,7 +465,6 @@
     total-royalties-paid: (var-get total-royalties-paid)
   }
 )
-
 ;; Get recipient in specific slot
 (define-read-only (get-recipient-slot-0)
   (map-get? recipient-slot-0 { key: u0 })
