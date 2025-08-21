@@ -452,7 +452,6 @@
 (define-read-only (get-royalty-recipient (recipient principal))
   (map-get? royalty-recipients { recipient: recipient })
 )
-
 ;; Get payment details
 (define-read-only (get-payment (payment-id uint))
   (map-get? payments { payment-id: payment-id })
